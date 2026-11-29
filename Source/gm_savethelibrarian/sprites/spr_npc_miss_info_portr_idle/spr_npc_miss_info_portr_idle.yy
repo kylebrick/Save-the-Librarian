@@ -20,7 +20,7 @@
   "HTile":false,
   "layers":[
     {"$GMImageLayer":"","%Name":"12048a64-c3f1-4a65-891d-132b26008803","blendMode":0,"displayName":"lin","isLocked":false,"name":"12048a64-c3f1-4a65-891d-132b26008803","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
-    {"$GMImageLayer":"","%Name":"0693084d-8f0b-4511-b57f-5c3ad49590a8","blendMode":0,"displayName":"ref","isLocked":false,"name":"0693084d-8f0b-4511-b57f-5c3ad49590a8","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
+    {"$GMImageLayer":"","%Name":"0693084d-8f0b-4511-b57f-5c3ad49590a8","blendMode":0,"displayName":"conc","isLocked":false,"name":"0693084d-8f0b-4511-b57f-5c3ad49590a8","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
     {"$GMImageLayer":"","%Name":"2c906683-38e1-4324-a898-00ef0c2de8fb","blendMode":0,"displayName":"guides","isLocked":true,"name":"2c906683-38e1-4324-a898-00ef0c2de8fb","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_npc_miss_info_portr_idle",
