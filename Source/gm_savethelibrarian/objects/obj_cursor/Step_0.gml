@@ -6,11 +6,11 @@ switch(room) {
 		_move_cursor_to_mouse();
 		break;
 	}
-	case rm_001_main_menu:		{type = 0;
+	case rm_002_main_menu:		{type = 0;
 		_move_cursor_to_mouse(); 
 		break;
 	}
-	case rm_002_opening:		{type = 0;
+	case rm_001_intro_cutscene:		{type = 0;
 		_move_cursor_to_mouse(); 
 		break;
 	}

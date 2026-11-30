@@ -6,8 +6,8 @@
   "name":"obj_pickup_ball",
   "overriddenProperties":[],
   "parent":{
-    "name":"5 - Puzzles",
-    "path":"folders/Objects/Levels/5 - Puzzles.yy",
+    "name":"4 - Puzzles",
+    "path":"folders/Objects/Levels/4 - Puzzles.yy",
   },
   "parentObjectId":{
     "name":"par_pickup",

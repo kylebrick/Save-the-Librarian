@@ -26,7 +26,7 @@
   "origin":4,
   "parent":{
     "name":"Cat-A-Logue",
-    "path":"folders/Sprites/Characters/Cat-A-Logue.yy",
+    "path":"folders/Sprites/Characters/NPCs/Cat-A-Logue.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

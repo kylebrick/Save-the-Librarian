@@ -1,6 +1,6 @@
 {
   "$GMSprite":"v2",
-  "%Name":"spr_npc_brookestacks",
+  "%Name":"spr_npc_brooke_portr_idle",
   "bboxMode":0,
   "bbox_bottom":112,
   "bbox_left":15,
@@ -23,7 +23,7 @@
     {"$GMImageLayer":"","%Name":"48a734fe-d467-4d61-9d9a-026447046728","blendMode":0,"displayName":"conc","isLocked":false,"name":"48a734fe-d467-4d61-9d9a-026447046728","opacity":40.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
     {"$GMImageLayer":"","%Name":"2c906683-38e1-4324-a898-00ef0c2de8fb","blendMode":0,"displayName":"guides","isLocked":true,"name":"2c906683-38e1-4324-a898-00ef0c2de8fb","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
-  "name":"spr_npc_brookestacks",
+  "name":"spr_npc_brooke_portr_idle",
   "nineSlice":{
     "$GMNineSliceData":"",
     "bottom":0,
@@ -47,14 +47,14 @@
   "origin":9,
   "parent":{
     "name":"Brooke Stacks",
-    "path":"folders/Sprites/Characters/Brooke Stacks.yy",
+    "path":"folders/Sprites/Characters/NPCs/Brooke Stacks.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
   "resourceVersion":"2.0",
   "sequence":{
     "$GMSequence":"v1",
-    "%Name":"spr_npc_brookestacks",
+    "%Name":"spr_npc_brooke_portr_idle",
     "autoRecord":true,
     "backdropHeight":768,
     "backdropImageOpacity":0.5,
@@ -78,7 +78,7 @@
       "resourceType":"KeyframeStore<MomentsEventKeyframe>",
       "resourceVersion":"2.0",
     },
-    "name":"spr_npc_brookestacks",
+    "name":"spr_npc_brooke_portr_idle",
     "playback":1,
     "playbackSpeed":30.0,
     "playbackSpeedType":0,
@@ -90,7 +90,7 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"b8b22f7c-8bba-4f20-b860-abd9595d00d6","path":"sprites/spr_npc_brookestacks/spr_npc_brookestacks.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"b8b22f7c-8bba-4f20-b860-abd9595d00d6","path":"sprites/spr_npc_brooke_portr_idle/spr_npc_brooke_portr_idle.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"279d1abd-ffb0-41c3-9064-d78c110ed1f5","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],

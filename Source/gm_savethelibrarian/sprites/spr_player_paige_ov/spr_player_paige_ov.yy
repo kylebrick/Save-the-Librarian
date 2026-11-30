@@ -49,7 +49,7 @@
   "origin":9,
   "parent":{
     "name":"Paige Turner",
-    "path":"folders/Sprites/Characters/Paige Turner.yy",
+    "path":"folders/Sprites/Characters/Players/Paige Turner.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

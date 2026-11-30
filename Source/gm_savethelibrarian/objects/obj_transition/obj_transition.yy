@@ -10,8 +10,8 @@
   "name":"obj_transition",
   "overriddenProperties":[],
   "parent":{
-    "name":"UI",
-    "path":"folders/Objects/UI.yy",
+    "name":"Misc.",
+    "path":"folders/Objects/UI/Misc..yy",
   },
   "parentObjectId":null,
   "persistent":true,

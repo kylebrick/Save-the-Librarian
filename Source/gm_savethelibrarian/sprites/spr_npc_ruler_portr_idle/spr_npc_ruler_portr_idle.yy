@@ -48,7 +48,7 @@
   "origin":9,
   "parent":{
     "name":"The Ruler",
-    "path":"folders/Sprites/Characters/The Ruler.yy",
+    "path":"folders/Sprites/Characters/NPCs/The Ruler.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

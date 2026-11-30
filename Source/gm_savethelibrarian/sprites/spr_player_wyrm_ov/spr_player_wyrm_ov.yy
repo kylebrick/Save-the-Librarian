@@ -49,7 +49,7 @@
   "origin":9,
   "parent":{
     "name":"Buck Wyrm",
-    "path":"folders/Sprites/Characters/Buck Wyrm.yy",
+    "path":"folders/Sprites/Characters/Players/Buck Wyrm.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

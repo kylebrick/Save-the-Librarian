@@ -11,8 +11,8 @@
   "name":"obj_textbox",
   "overriddenProperties":[],
   "parent":{
-    "name":"UI",
-    "path":"folders/Objects/UI.yy",
+    "name":"Misc.",
+    "path":"folders/Objects/UI/Misc..yy",
   },
   "parentObjectId":{
     "name":"obj_macro",

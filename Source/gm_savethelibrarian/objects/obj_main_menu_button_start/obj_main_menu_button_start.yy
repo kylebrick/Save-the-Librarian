@@ -9,7 +9,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Buttons",
-    "path":"folders/Objects/Levels/1 - Main Menu/Buttons.yy",
+    "path":"folders/Objects/UI/Main Menu/Buttons.yy",
   },
   "parentObjectId":{
     "name":"par_main_menu_button",

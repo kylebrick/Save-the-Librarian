@@ -49,7 +49,7 @@
   "origin":9,
   "parent":{
     "name":"Lyle Brary",
-    "path":"folders/Sprites/Characters/Lyle Brary.yy",
+    "path":"folders/Sprites/Characters/Players/Lyle Brary.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

@@ -10,8 +10,8 @@
   "name":"par_char_select_player",
   "overriddenProperties":[],
   "parent":{
-    "name":"3 - Character Select",
-    "path":"folders/Objects/Levels/3 - Character Select.yy",
+    "name":"2 - Character Select",
+    "path":"folders/Objects/Levels/2 - Character Select.yy",
   },
   "parentObjectId":null,
   "persistent":false,

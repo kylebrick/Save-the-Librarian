@@ -10,7 +10,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Triggers",
-    "path":"folders/Objects/Levels/4 - Level/Triggers.yy",
+    "path":"folders/Objects/Levels/3 - Level/Triggers.yy",
   },
   "parentObjectId":{
     "name":"par_tile",

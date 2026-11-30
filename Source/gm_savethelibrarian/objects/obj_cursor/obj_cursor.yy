@@ -11,8 +11,8 @@
   "name":"obj_cursor",
   "overriddenProperties":[],
   "parent":{
-    "name":"UI",
-    "path":"folders/Objects/UI.yy",
+    "name":"Cursor",
+    "path":"folders/Objects/UI/Cursor.yy",
   },
   "parentObjectId":null,
   "persistent":true,

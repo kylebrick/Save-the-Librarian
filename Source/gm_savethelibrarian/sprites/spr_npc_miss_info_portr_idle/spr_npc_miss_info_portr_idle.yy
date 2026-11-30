@@ -19,7 +19,10 @@
   "height":128,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"12048a64-c3f1-4a65-891d-132b26008803","blendMode":0,"displayName":"lin","isLocked":false,"name":"12048a64-c3f1-4a65-891d-132b26008803","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"87574f3b-7686-421e-888e-1518d0aaab23","blendMode":0,"displayName":"glow","isLocked":false,"name":"87574f3b-7686-421e-888e-1518d0aaab23","opacity":10.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"428ccb67-bef6-462b-8f39-d7928c532e5f","blendMode":0,"displayName":"lin&col_v2","isLocked":false,"name":"428ccb67-bef6-462b-8f39-d7928c532e5f","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"5bc18602-6945-4de7-b7a0-15b297315a2b","blendMode":0,"displayName":"lin&col_v1","isLocked":false,"name":"5bc18602-6945-4de7-b7a0-15b297315a2b","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
+    {"$GMImageLayer":"","%Name":"12048a64-c3f1-4a65-891d-132b26008803","blendMode":0,"displayName":"lin","isLocked":false,"name":"12048a64-c3f1-4a65-891d-132b26008803","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
     {"$GMImageLayer":"","%Name":"0693084d-8f0b-4511-b57f-5c3ad49590a8","blendMode":0,"displayName":"conc","isLocked":false,"name":"0693084d-8f0b-4511-b57f-5c3ad49590a8","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
     {"$GMImageLayer":"","%Name":"2c906683-38e1-4324-a898-00ef0c2de8fb","blendMode":0,"displayName":"guides","isLocked":true,"name":"2c906683-38e1-4324-a898-00ef0c2de8fb","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
@@ -47,7 +50,7 @@
   "origin":9,
   "parent":{
     "name":"Miss Information",
-    "path":"folders/Sprites/Characters/Miss Information.yy",
+    "path":"folders/Sprites/Characters/NPCs/Miss Information.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

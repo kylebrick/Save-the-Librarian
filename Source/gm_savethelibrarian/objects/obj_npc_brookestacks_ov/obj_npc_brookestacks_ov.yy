@@ -7,7 +7,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Characters",
-    "path":"folders/Objects/Levels/4 - Level/Characters.yy",
+    "path":"folders/Objects/Levels/3 - Level/Characters.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_npc_brookestacks_ov",
-    "path":"sprites/spr_npc_brookestacks_ov/spr_npc_brookestacks_ov.yy",
+    "name":"spr_npc_brooke_ov",
+    "path":"sprites/spr_npc_brooke_ov/spr_npc_brooke_ov.yy",
   },
   "spriteMaskId":null,
   "visible":true,

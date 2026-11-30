@@ -9,8 +9,8 @@
   "name":"obj_pickup_node",
   "overriddenProperties":[],
   "parent":{
-    "name":"5 - Puzzles",
-    "path":"folders/Objects/Levels/5 - Puzzles.yy",
+    "name":"4 - Puzzles",
+    "path":"folders/Objects/Levels/4 - Puzzles.yy",
   },
   "parentObjectId":null,
   "persistent":false,

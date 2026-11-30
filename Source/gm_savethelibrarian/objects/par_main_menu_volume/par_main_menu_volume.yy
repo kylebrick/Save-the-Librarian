@@ -12,7 +12,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Volume Bars",
-    "path":"folders/Objects/Levels/1 - Main Menu/Options/Volume Bars.yy",
+    "path":"folders/Objects/UI/Main Menu/Options/Volume Bars.yy",
   },
   "parentObjectId":null,
   "persistent":false,

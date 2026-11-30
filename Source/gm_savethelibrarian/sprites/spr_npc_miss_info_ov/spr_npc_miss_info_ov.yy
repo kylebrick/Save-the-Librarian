@@ -26,7 +26,7 @@
   "origin":9,
   "parent":{
     "name":"Miss Information",
-    "path":"folders/Sprites/Characters/Miss Information.yy",
+    "path":"folders/Sprites/Characters/NPCs/Miss Information.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

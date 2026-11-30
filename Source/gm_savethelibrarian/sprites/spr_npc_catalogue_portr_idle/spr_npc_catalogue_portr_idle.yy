@@ -19,6 +19,7 @@
   "height":128,
   "HTile":false,
   "layers":[
+    {"$GMImageLayer":"","%Name":"9a17cd09-965d-4520-9611-533a7673ea64","blendMode":0,"displayName":"outline","isLocked":false,"name":"9a17cd09-965d-4520-9611-533a7673ea64","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
     {"$GMImageLayer":"","%Name":"48ae6508-d1f9-49d9-a693-21139366fc82","blendMode":0,"displayName":"fx","isLocked":false,"name":"48ae6508-d1f9-49d9-a693-21139366fc82","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
     {"$GMImageLayer":"","%Name":"99f06856-e9f4-4420-852f-b9823b7a8e14","blendMode":0,"displayName":"lin&col","isLocked":false,"name":"99f06856-e9f4-4420-852f-b9823b7a8e14","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
     {"$GMImageFolderLayer":"","%Name":"2d429368-318c-472b-94f7-f2015ec754fd","blendMode":0,"displayName":"Backup","isLocked":true,"layers":[
@@ -54,7 +55,7 @@
   "origin":9,
   "parent":{
     "name":"Cat-A-Logue",
-    "path":"folders/Sprites/Characters/Cat-A-Logue.yy",
+    "path":"folders/Sprites/Characters/NPCs/Cat-A-Logue.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
