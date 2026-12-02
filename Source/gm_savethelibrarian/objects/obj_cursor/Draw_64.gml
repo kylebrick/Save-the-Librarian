@@ -14,8 +14,9 @@ draw_sprite_ext(
 
 //Type
 switch(type) {
-	case 0: {_state_default_idle();	break;}
-	case 1: {_state_puzzle_idle();	break;}
+	case 0: {						break;}
+	case 1: {_state_default_idle();	break;}
+	case 2: {_state_puzzle_idle();	break;}
 }
 
 //Functions

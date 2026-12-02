@@ -3,7 +3,7 @@
   "%Name":"spr_player_paige_portr_idle",
   "bboxMode":0,
   "bbox_bottom":111,
-  "bbox_left":31,
+  "bbox_left":28,
   "bbox_right":71,
   "bbox_top":43,
   "collisionKind":1,

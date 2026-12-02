@@ -11,6 +11,7 @@ hover_off			= 1				;
 hover_scale			= 1.15			;
 
 visible				= false			;
+image_speed			= 0;
 	
 awake				= false			;
 state				= 0				;
@@ -20,3 +21,5 @@ options_move_spd	= move_spd/2	;
 del_min				= 0.15			;
 del_max				= 0.25			;
 orig_depth			= depth			;
+
+sfx_once			= false			;

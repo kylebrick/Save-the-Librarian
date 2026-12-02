@@ -2,28 +2,28 @@
 
 //State-Machine
 switch(room) {
-	case rm_000_startup:		{type = 0;
+	case rm_000_startup:			{type = 0;
 		_move_cursor_to_mouse();
 		break;
 	}
-	case rm_002_main_menu:		{type = 0;
+	case rm_001_intro_cutscene:		{type = 1
 		_move_cursor_to_mouse(); 
 		break;
 	}
-	case rm_001_intro_cutscene:		{type = 0;
+	case rm_002_main_menu:			{type = 1;
 		_move_cursor_to_mouse(); 
 		break;
 	}
-	case rm_003_char_select:	{type = 0;
+	case rm_003_char_select:		{type = 1;
 		_move_cursor_to_mouse(); 
 		break;
 	}
-	case rm_004_level:			{type = 0;
+	case rm_004_level:				{type = 1;
 		_move_cursor_to_mouse();
 		_grid_cursor_input();
 		break;
 	}
-	case rm_005_puzzle:			{type = 1;
+	case rm_005_puzzle:				{type = 1;
 		_move_cursor_to_mouse();
 		break;
 	}

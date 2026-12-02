@@ -23,8 +23,9 @@ alpha				= 0;
 alpha_min			= 0.65;
 alpha_max			= 1;
 alpha_spd			= 0.45;
+image_speed			= 0;
 
-cursor_default_spr	= spr_cursor_default;
+cursor_default_spr	= spr_cursor_puzzle;
 cursor_puzzle_spr	= spr_cursor_puzzle;
 
 //Pickup

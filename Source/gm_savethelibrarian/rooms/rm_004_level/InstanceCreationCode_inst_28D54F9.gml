@@ -1,0 +1,20 @@
+function _trigger() {
+	var _lyle		= global.director.char_get_name("lyle_brary")	;
+	var _cat		= global.director.char_get_name("cat_a_logue")	;
+	scr_create_textbox(_lyle,_cat,
+		[
+			[_lyle,"Ok. I'm ready to solve your puzzle."],
+			[_cat,"Hum dee dum dum... dee day..."],
+			[_lyle,"H-...hello?"],
+			[_cat,"I'll be with you in a moment. Thank you."],
+			[_lyle,"Don't you have a puzzle for me to solve?"],
+			[_cat,"Oh yes, I do. But first..."],
+			[_cat,"...this goes over here... and this goes- yes. Yes indeed."],
+			[_lyle,"I take it sorting is an intimate process for you?"],
+			[_cat,"Mhm. Quite."],
+			[_lyle,"Can I solve the puzzle please?"],
+			[_cat,"So impatient. Alright. A brain-tingler' for you then."],
+		],
+		function() {room_goto(rm_005_puzzle);}
+	);
+}

@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_cursor_default",
-    "path":"sprites/spr_cursor_default/spr_cursor_default.yy",
+    "name":"spr_cursor_puzzle",
+    "path":"sprites/spr_cursor_puzzle/spr_cursor_puzzle.yy",
   },
   "spriteMaskId":{
     "name":"spr_cursor_default",

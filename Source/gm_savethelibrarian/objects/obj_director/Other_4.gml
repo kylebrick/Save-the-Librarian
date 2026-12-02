@@ -3,14 +3,18 @@
 switch(room) {
 	case rm_000_startup: {
 		
-		//Transition Once Loaded
+		//Prepare Init Load
+		with(obj_startup) load_ready = true;
+		break;
+	}
+	case rm_001_intro_cutscene: {
+		
+		//Room Music
 		with(obj_maestro) {
-			if	(audio_group_is_loaded(audiogroup_music)) &&
-				(audio_group_is_loaded(audiogroup_sfx)) {
-					room_goto(rm_002_main_menu);
-					break;
+			if(audio_group_is_loaded(audiogroup_music)) {
+				audio_stop_all();
+				if(!audio_is_playing(mus_intro)) audio_play_sound(mus_intro,0,false);
 			}
-			else room_goto(rm_002_main_menu); //Debug
 		}
 		break;
 	}
@@ -18,13 +22,23 @@ switch(room) {
 		
 		//Room Music
 		with(obj_maestro) {
-			if(audio_group_is_loaded(aud_group_music)) {
-				if(!audio_is_playing(mus_main_menu)) audio_play_sound(mus_main_menu,0,true);
+			if(audio_group_is_loaded(audiogroup_music)) {
+				audio_stop_all();
+				if(!audio_is_playing(mus_main_menu_v2)) audio_play_sound(mus_main_menu_v2,0,true);
 			}
-		}		
+		}
+		break;
 	}
 	case rm_004_level: {
-		
+
+		//Room Music
+		with(obj_maestro) {
+			if(audio_group_is_loaded(audiogroup_music)) {
+				audio_stop_all();
+				if(!audio_is_playing(mus_library)) audio_play_sound(mus_library,0,true);
+			}
+		}
+
 		//Cursor Init Position
 		with(obj_cursor) {
 			x = mouse_x+obj_camera.x_pos;
@@ -37,6 +51,22 @@ switch(room) {
 			y_pos = other.room_init_pos_y;
 			camera_set_view_pos(cam,x_pos-(cam_w/2),y_pos-(cam_h/2));
 		}
+		
+		break;
+	}
+case rm_005_puzzle: {
+
+		//Room Music
+		with(obj_maestro) {
+			if(audio_group_is_loaded(audiogroup_music)) {
+				audio_stop_all();
+				var _ran = choose(0,1);
+				if		(_ran == 0) {if(!audio_is_playing(mus_puzzle))		audio_play_sound(mus_puzzle,	0,true);}
+				else if	(_ran == 1) {if(!audio_is_playing(mus_miss_info))	audio_play_sound(mus_miss_info,	0,true);}
+			}
+		}
+		
+		break;
 	}
 }
 

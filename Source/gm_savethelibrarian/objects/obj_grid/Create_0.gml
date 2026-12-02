@@ -10,7 +10,7 @@ grid_map		= mp_grid_create(
 					global.grid_size,
 					global.grid_size
 				);
-grid_alpha		= 0.1;
+grid_alpha		= 0	; //0.1
 
 //Move
 last_valid_x	= -1 ;

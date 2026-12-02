@@ -89,10 +89,11 @@ switch(state) {
 	}
 	case 10:	{ //Fade to Black
 
-		draw_sprite_ext(sprite_index,7,x,y,1,1,0,c_white,scene_fade_alpha);
+		draw_sprite_ext(sprite_index,7,x,y,1,1,0,c_white,0);
+		alarm_state_inc();
 		
-		scene_fade_alpha = lerp(scene_fade_alpha,0,scene_fade_spd);
-		if(scene_fade_alpha <= 0) alarm_state_inc();
+		//scene_fade_alpha = lerp(scene_fade_alpha,0,scene_fade_spd);
+		//if(scene_fade_alpha <= 0) 
 			
 		break;
 	}

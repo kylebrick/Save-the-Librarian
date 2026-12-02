@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"mus_main_menu",
+  "%Name":"mus_library",
   "audioGroupId":{
     "name":"audiogroup_music",
     "path":"audiogroups/audiogroup_music",
@@ -10,9 +10,9 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":25.638277,
+  "duration":92.10526,
   "exportDir":"",
-  "name":"mus_main_menu",
+  "name":"mus_library",
   "parent":{
     "name":"Music",
     "path":"folders/Audio/Music.yy",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"mus_main_menu.ogg",
+  "soundFile":"mus_library.wav",
   "volume":1.0,
 }
