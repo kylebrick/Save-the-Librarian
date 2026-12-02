@@ -19,9 +19,10 @@
   "height":128,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"32cb62f0-792b-48bf-b3f5-9c3562ab736a","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"32cb62f0-792b-48bf-b3f5-9c3562ab736a","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
-    {"$GMImageLayer":"","%Name":"12048a64-c3f1-4a65-891d-132b26008803","blendMode":0,"displayName":"lin","isLocked":false,"name":"12048a64-c3f1-4a65-891d-132b26008803","opacity":44.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
-    {"$GMImageLayer":"","%Name":"0693084d-8f0b-4511-b57f-5c3ad49590a8","blendMode":0,"displayName":"ref","isLocked":false,"name":"0693084d-8f0b-4511-b57f-5c3ad49590a8","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
+    {"$GMImageLayer":"","%Name":"181ffbdc-0406-40ef-a1f5-187d649a8600","blendMode":0,"displayName":"lin&col","isLocked":false,"name":"181ffbdc-0406-40ef-a1f5-187d649a8600","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"8f2ec23c-ef30-4180-8151-cc5eb467076e","blendMode":0,"displayName":"detail","isLocked":false,"name":"8f2ec23c-ef30-4180-8151-cc5eb467076e","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
+    {"$GMImageLayer":"","%Name":"23c03d8b-7e4f-485d-b386-5b5b2b102a9f","blendMode":0,"displayName":"lin","isLocked":false,"name":"23c03d8b-7e4f-485d-b386-5b5b2b102a9f","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
+    {"$GMImageLayer":"","%Name":"32cb62f0-792b-48bf-b3f5-9c3562ab736a","blendMode":0,"displayName":"conc","isLocked":false,"name":"32cb62f0-792b-48bf-b3f5-9c3562ab736a","opacity":25.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
     {"$GMImageLayer":"","%Name":"2c906683-38e1-4324-a898-00ef0c2de8fb","blendMode":0,"displayName":"guides","isLocked":true,"name":"2c906683-38e1-4324-a898-00ef0c2de8fb","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_npc_ruler_portr_idle",

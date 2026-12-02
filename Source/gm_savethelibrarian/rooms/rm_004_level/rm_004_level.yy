@@ -115,7 +115,7 @@
           -2147483648,-41,0,-2,7,-4,5,-2,7,-5,0,-68,-2147483648,-41,0,-2,7,-4,5,-2,7,-5,0,-68,-2147483648,-54,
           0,-68,-2147483648,-54,0,-68,-2147483648,-43,0,-4,5,-7,0,-556,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_library","path":"tilesets/ts_library/ts_library.yy",},"userdefinedDepth":false,"visible":false,"x":0,"y":0,},
-    {"$GMRBackgroundLayer":"","%Name":"Bgr","animationFPS":15.0,"animationSpeedType":0,"colour":4282785302,"depth":1500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Bgr","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
+    {"$GMRBackgroundLayer":"","%Name":"Bgr","animationFPS":15.0,"animationSpeedType":0,"colour":4289551430,"depth":1500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Bgr","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
   "name":"rm_004_level",
   "parent":{

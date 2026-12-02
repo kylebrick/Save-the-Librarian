@@ -4,17 +4,15 @@ switch(room) {
 	case rm_000_startup: {
 		
 		//Transition Once Loaded
-		/*
 		with(obj_maestro) {
 			if	(audio_group_is_loaded(audiogroup_music)) &&
 				(audio_group_is_loaded(audiogroup_sfx)) {
-					room_goto(rm_001_main_menu);
+					room_goto(rm_002_main_menu);
 					break;
 			}
-			else room_goto(rm_001_main_menu); //Debug
+			else room_goto(rm_002_main_menu); //Debug
 		}
 		break;
-		*/
 	}
 	case rm_002_main_menu: {
 		
