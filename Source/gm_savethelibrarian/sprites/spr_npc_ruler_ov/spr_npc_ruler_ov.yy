@@ -23,7 +23,7 @@
   ],
   "name":"spr_npc_ruler_ov",
   "nineSlice":null,
-  "origin":4,
+  "origin":9,
   "parent":{
     "name":"The Ruler",
     "path":"folders/Sprites/Characters/NPCs/The Ruler.yy",
@@ -76,7 +76,7 @@
     "visibleRange":null,
     "volume":1.0,
     "xorigin":10,
-    "yorigin":20,
+    "yorigin":37,
   },
   "swatchColours":null,
   "swfPrecision":0.5,

@@ -17,7 +17,7 @@
   ],
   "gridX":0,
   "gridY":0,
-  "height":16,
+  "height":24,
   "HTile":false,
   "layers":[
     {"$GMImageLayer":"","%Name":"3e82b1d9-5cbe-4c85-9f2c-7ee02c5e1ae4","blendMode":0,"displayName":"hand","isLocked":false,"name":"3e82b1d9-5cbe-4c85-9f2c-7ee02c5e1ae4","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
@@ -91,5 +91,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":16,
+  "width":24,
 }

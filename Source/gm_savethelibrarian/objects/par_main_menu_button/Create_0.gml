@@ -19,4 +19,4 @@ options_x_offset	= 64			;
 options_move_spd	= move_spd/2	;
 del_min				= 0.15			;
 del_max				= 0.25			;
-
+orig_depth			= depth			;

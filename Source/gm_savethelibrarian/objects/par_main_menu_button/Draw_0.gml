@@ -9,13 +9,15 @@ if(awake) {
 			image_yscale	= lerp(image_yscale,scale_y_to,scale_spd);
 	
 			if(place_meeting(x,y,obj_cursor)) {
-				scale_x_to = hover_scale;
-				scale_y_to = hover_scale;
+				image_index = 1;
+				scale_x_to	= hover_scale;
+				scale_y_to	= hover_scale;
 				if(mouse_check_button_pressed(mb_left)) _press_button();
 			}
 			else {
-				scale_x_to = 1;
-				scale_y_to = 1;
+				image_index = 0;
+				scale_x_to	= 1;
+				scale_y_to	= 1;
 			}			
 			break;
 		}
@@ -47,5 +49,5 @@ if(awake) {
 		}
 		default: break;
 	}
-	draw_sprite_ext(sprite_index,0,x,y,image_xscale,image_yscale,image_angle,c_white,image_alpha);
+	draw_sprite_ext(sprite_index,image_index,x,y,image_xscale,image_yscale,image_angle,c_white,image_alpha);
 }

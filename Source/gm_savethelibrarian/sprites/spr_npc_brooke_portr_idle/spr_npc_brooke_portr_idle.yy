@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_npc_brooke_portr_idle",
   "bboxMode":0,
-  "bbox_bottom":112,
-  "bbox_left":15,
-  "bbox_right":96,
-  "bbox_top":15,
+  "bbox_bottom":111,
+  "bbox_left":20,
+  "bbox_right":86,
+  "bbox_top":63,
   "collisionKind":1,
   "collisionTolerance":0,
   "DynamicTexturePage":false,
@@ -21,7 +21,7 @@
   "layers":[
     {"$GMImageLayer":"","%Name":"f0364b66-a1a5-471d-99fd-d5226a9cf4e8","blendMode":0,"displayName":"lin","isLocked":false,"name":"f0364b66-a1a5-471d-99fd-d5226a9cf4e8","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
     {"$GMImageLayer":"","%Name":"48a734fe-d467-4d61-9d9a-026447046728","blendMode":0,"displayName":"conc","isLocked":false,"name":"48a734fe-d467-4d61-9d9a-026447046728","opacity":40.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
-    {"$GMImageLayer":"","%Name":"2c906683-38e1-4324-a898-00ef0c2de8fb","blendMode":0,"displayName":"guides","isLocked":true,"name":"2c906683-38e1-4324-a898-00ef0c2de8fb","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"2c906683-38e1-4324-a898-00ef0c2de8fb","blendMode":0,"displayName":"guides","isLocked":true,"name":"2c906683-38e1-4324-a898-00ef0c2de8fb","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
   ],
   "name":"spr_npc_brooke_portr_idle",
   "nineSlice":{

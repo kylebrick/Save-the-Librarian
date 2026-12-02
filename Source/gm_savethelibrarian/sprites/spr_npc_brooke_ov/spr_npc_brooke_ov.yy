@@ -23,7 +23,7 @@
   ],
   "name":"spr_npc_brooke_ov",
   "nineSlice":null,
-  "origin":4,
+  "origin":9,
   "parent":{
     "name":"Brooke Stacks",
     "path":"folders/Sprites/Characters/NPCs/Brooke Stacks.yy",
@@ -76,7 +76,7 @@
     "visibleRange":null,
     "volume":1.0,
     "xorigin":12,
-    "yorigin":12,
+    "yorigin":18,
   },
   "swatchColours":null,
   "swfPrecision":0.5,
