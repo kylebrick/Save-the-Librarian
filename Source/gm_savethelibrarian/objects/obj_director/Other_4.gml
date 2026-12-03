@@ -7,7 +7,7 @@ switch(room) {
 		with(obj_startup) load_ready = true;
 		break;
 	}
-	case rm_001_intro_cutscene: {
+	case rm_002_intro_cutscene: {
 		
 		//Room Music
 		with(obj_maestro) {
@@ -18,7 +18,7 @@ switch(room) {
 		}
 		break;
 	}
-	case rm_002_main_menu: {
+	case rm_001_main_menu: {
 		
 		//Room Music
 		with(obj_maestro) {

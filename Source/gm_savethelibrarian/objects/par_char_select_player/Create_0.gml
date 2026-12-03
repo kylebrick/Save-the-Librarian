@@ -27,3 +27,5 @@ player_selected		= 0				;/*
 
 image_speed			= 0				;
 visible				= false			;
+
+speech_sfx			= sfx_speech_lyle_brary;

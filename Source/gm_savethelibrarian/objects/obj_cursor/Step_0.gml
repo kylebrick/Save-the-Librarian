@@ -6,24 +6,24 @@ switch(room) {
 		_move_cursor_to_mouse();
 		break;
 	}
-	case rm_001_intro_cutscene:		{type = 1
+	case rm_002_intro_cutscene:		{type = 1
 		_move_cursor_to_mouse(); 
 		break;
 	}
-	case rm_002_main_menu:			{type = 1;
-		_move_cursor_to_mouse(); 
+	case rm_001_main_menu:			{type = 1;
+		if(!pressing) _move_cursor_to_mouse(); 
 		break;
 	}
 	case rm_003_char_select:		{type = 1;
 		_move_cursor_to_mouse(); 
 		break;
 	}
-	case rm_004_level:				{type = 1;
+	case rm_004_level:				{type = 2;
 		_move_cursor_to_mouse();
 		_grid_cursor_input();
 		break;
 	}
-	case rm_005_puzzle:				{type = 1;
+	case rm_005_puzzle:				{type = 3;
 		_move_cursor_to_mouse();
 		break;
 	}

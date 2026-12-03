@@ -12,6 +12,6 @@ function _press_button() {
 		audio_play_sound(sfx_button_select,0,false);
 		
 		var _trans			= instance_create_layer(-44,-44,"UI",obj_transition);
-			_trans.room_to	= rm_001_intro_cutscene;
+			_trans.room_to	= rm_002_intro_cutscene;
 	}
 }

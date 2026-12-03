@@ -1,5 +1,7 @@
 ///@desc Init
 
+event_inherited();
+
 vol_bar			= noone;
 pos_offset		= 3;
 facing			= 1;
@@ -12,3 +14,5 @@ hover_scale_y	= scale_y*1.25;
 select_scale_x	= scale_x*0.75;
 select_scale_y	= scale_y*0.75;
 scale_spd		= 0.35;
+
+press_sfx		= sfx_button_select;

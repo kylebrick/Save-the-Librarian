@@ -31,20 +31,29 @@ function _press_button() {
 	switch(player_selected) {
 		case 0:	{
 			global.pl_character = players.lyle_brary;
-			with(obj_char_select_player_lyle) image_index = 1;
-			audio_play_sound(sfx_speech_lyle_brary,0,false);
+			with(obj_char_select_player_lyle) {
+				image_index = 1;
+				audio_stop_sound(speech_sfx);
+				audio_play_sound(speech_sfx,0,false);
+			}
 			break;
 		}
 		case 1:	{
 			global.pl_character = players.paige_turner;
-			with(obj_char_select_player_paige) image_index = 1;
-			audio_play_sound(sfx_speech_paige_turner,0,false);
+			with(obj_char_select_player_paige) {
+				image_index = 1;
+				audio_stop_sound(speech_sfx);
+				audio_play_sound(speech_sfx,0,false);
+			}
 			break;
 		}
 		case 2:	{
 			global.pl_character = players.buck_wyrm;
-			with(obj_char_select_player_wyrm) image_index = 1;
-			audio_play_sound(sfx_speech_buck_wyrm,0,false);
+			with(obj_char_select_player_wyrm) {
+				image_index = 1;
+				audio_stop_sound(speech_sfx);
+				audio_play_sound(speech_sfx,0,false);
+			}
 			break;
 		}
 	}

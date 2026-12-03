@@ -11,11 +11,18 @@ draw_sprite_ext(
 );
 
 //Scale
+if(point_in_rectangle(
+	global.cursor.x,global.cursor.y,
+	bbox_left,bbox_top,bbox_right,bbox_bottom
+)) {
+
+	scale_x_to = hover_scale_x;
+	scale_y_to = hover_scale_y;
+}
+else {
+	scale_x_to = 1;
+	scale_y_to = 1;
+}
+
 scale_x = lerp(scale_x,scale_x_to,scale_spd);
 scale_y = lerp(scale_y,scale_y_to,scale_spd);
-
-//Debug
-/*
-draw_set_color(c_aqua);
-draw_rectangle(bbox_left,bbox_top,bbox_right,bbox_bottom,true);
-draw_set_color(c_white);

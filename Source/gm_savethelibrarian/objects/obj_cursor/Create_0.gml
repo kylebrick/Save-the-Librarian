@@ -2,7 +2,13 @@
 
 //Type
 global.cursor		= self;
-cursor_type			= 0; //0 - Cursor; 1 - Hand;
+cursor_type			= 0; //0 - None; 1 - Default; 2 - Grid; 3 - Puzzle;
+
+button				= noone;
+can_press			= true;
+pressing			= false;
+pressed				= false;
+press_delay			= 0.1;
 
 //Movement
 x_pos				= mouse_x;
@@ -25,8 +31,11 @@ alpha_max			= 1;
 alpha_spd			= 0.45;
 image_speed			= 0;
 
-cursor_default_spr	= spr_cursor_puzzle;
-cursor_puzzle_spr	= spr_cursor_puzzle;
+cursor_default_spr	= spr_cursor;
+cursor_grab_spr		= spr_cursor_grab;		cursor_grab_spr_spd		= 0.1;
+cursor_point_spr	= spr_cursor_point;		cursor_point_spr_spd	= 0.1;
+cursor_press_spr	= spr_cursor_press;		cursor_press_spr_spd	= 0.75;
+cursor_interact_spr	= spr_cursor_interact;	cursor_interact_spr_spd	= 0.1;
 
 //Pickup
 pickup_move_spd		= 0.1	;

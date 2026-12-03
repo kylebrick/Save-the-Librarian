@@ -4,6 +4,8 @@ event_inherited();
 x_to = xstart-move_off;
 
 function _press_button() {
+	audio_play_sound(press_sfx,0,false);
+	
 	var _del_min = del_min;
 	var _del_max = del_max;
 	var _del_sec = random_range(_del_min,_del_max);

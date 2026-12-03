@@ -14,7 +14,10 @@
     "name":"Buttons",
     "path":"folders/Objects/UI/Main Menu/Buttons.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"par_button",
+    "path":"objects/par_button/par_button.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

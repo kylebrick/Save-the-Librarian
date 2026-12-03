@@ -14,20 +14,77 @@ draw_sprite_ext(
 
 //Type
 switch(type) {
-	case 0: {						break;}
-	case 1: {_state_default_idle();	break;}
-	case 2: {_state_puzzle_idle();	break;}
+	case 0:  {					break;}
+	case 1:  {_state_default();	break;}
+	case 2:  {_state_grid();	break;}
+	case 3:  {_state_puzzle();	break;}
+	default: {					break;}
 }
 
 //Functions
 #region
 
-function _state_default_idle()	{
-	if(alpha < alpha_max) && (distance_to_point(mouse_x,mouse_y)<4) alpha += alpha_spd;
-	sprite_index = cursor_default_spr;
-	image_index	 = 0;
+function _state_default()	{
+	
+	if(!pressing) {
+		if(_touching_button()) {
+			_alpha_incr(); _scale_incr();
+			sprite_index	= cursor_point_spr;
+			image_speed		= cursor_point_spr_spd;
+			
+			if(can_press) {
+				if(mouse_check_button_pressed(mb_left)) {
+					button		= instance_nearest(x,y,par_button);
+					pressing	= true;
+					can_press	= false;
+				}
+			}
+		}
+		else {
+			//Init Appear
+			if(alpha < alpha_min) alpha += alpha_spd;
+			_alpha_decr(); _scale_decr();
+			sprite_index	= cursor_default_spr;
+			image_index		= 0;
+		}
+	}
+	else {
+		sprite_index = cursor_press_spr;
+		if(image_index >= 1) && (image_index < 2) {
+			if(!pressed) {
+				with(button) _press_button();
+				pressed = true;
+			}
+		}
+		else if(image_index >= image_number-1) {
+			image_index = image_number-1;
+			image_speed	= 0;
+			
+			button	 = noone;
+			pressing = false;
+			if(!alarm[0]) alarm[0] = global.game_spd*press_delay;
+		}
+		else image_speed = cursor_press_spr_spd;
+	}
 }
-function _state_puzzle_idle()	{
+function _state_grid()		{
+
+	if(_touching_button()) {
+		_alpha_incr();
+		_scale_incr();
+		sprite_index	= cursor_point_spr;
+		image_speed		= cursor_point_spr_spd;
+	}
+	else {
+		//Init Appear
+		if(alpha < alpha_min) alpha += alpha_spd;
+		_alpha_decr();
+		_scale_decr();
+		sprite_index	= cursor_default_spr;
+		image_index		= 0;
+	}
+}
+function _state_puzzle()	{
 	sprite_index = cursor_puzzle_spr;
 	image_index	 = 0;
 	
@@ -64,23 +121,31 @@ function _state_puzzle_idle()	{
 		}
 	}
 }
-function _alpha_incr()			{
-	if(alpha < alpha_max) alpha += alpha_spd;
-}
-function _alpha_decr()			{
-	if(alpha > alpha_min) alpha -= alpha_spd;
-}
-function _scale_incr()			{
-	if(x_scale < scale_max) x_scale += scale_spd;
-	if(y_scale < scale_max) y_scale += scale_spd;
-}
-function _scale_decr()			{
-	if(x_scale > scale_min) x_scale -= scale_spd;
-	if(y_scale > scale_min) y_scale -= scale_spd;
-}
-function _touching_pickup()		{
-	if(place_meeting(x,y,par_pickup))	return true;
-	else								return false;
-}
+
+	//Misc. Func.
+	#region
+	function _alpha_incr()			{
+		if(alpha < alpha_max) alpha += alpha_spd;
+	}
+	function _alpha_decr()			{
+		if(alpha > alpha_min) alpha -= alpha_spd;
+	}
+	function _scale_incr()			{
+		if(x_scale < scale_max) x_scale += scale_spd;
+		if(y_scale < scale_max) y_scale += scale_spd;
+	}
+	function _scale_decr()			{
+		if(x_scale > scale_min) x_scale -= scale_spd;
+		if(y_scale > scale_min) y_scale -= scale_spd;
+	}
+	function _touching_pickup()		{
+		if(place_meeting(x,y,par_pickup))	return true;
+		else								return false;
+	}
+	function _touching_button()		{		
+		if	(place_meeting(x,y,par_button))	return true;
+		else								return false;		
+	}
+	#endregion
 
 #endregion

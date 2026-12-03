@@ -9,12 +9,12 @@ scene_delay_timers		= [
 	0.20,	//Fade -> 01 -			No Text
 	3,		//Fade -> 01 -			w/ Text
 	0.20,	//Fade -> 01 -> 02 -	No Text
-	2.75,	//Fade -> 02 -			w/ Text
-	0.25,	//Fade -> 02 -> 03 -	No Text
-	2.75,	//Fade -> 03 -			w/ Text
-	0.25,	//Fade -> 03 -> 04 -	No Text
-	1.50,	//Fade -> 04 -			w/ Text
-	2,		//Fade to Black
+	2.50,	//Fade -> 02 -			w/ Text
+	0.20,	//Fade -> 02 -> 03 -	No Text
+	2.50,	//Fade -> 03 -			w/ Text
+	0.20,	//Fade -> 03 -> 04 -	No Text
+	1,		//Fade -> 04 -			w/ Text
+	2,		//Cut to Black
 	0		//Next Room
 ];
 image_speed				= 0;

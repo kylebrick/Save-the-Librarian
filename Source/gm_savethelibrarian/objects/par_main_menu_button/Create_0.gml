@@ -1,5 +1,7 @@
 ///@desc Init
 
+event_inherited();
+
 x_to				= xstart		;
 y_to				= ystart		;
 scale_x_to			= image_xscale	;
@@ -21,5 +23,6 @@ options_move_spd	= move_spd/2	;
 del_min				= 0.15			;
 del_max				= 0.25			;
 orig_depth			= depth			;
+depth_front			= orig_depth-4	;
 
 sfx_once			= false			;
