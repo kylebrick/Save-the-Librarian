@@ -11,4 +11,12 @@ contr_type	= 0;		//Keyboard/Mouse
 face_dir	= 1;
 image_speed = 0;
 
+//Sprite
+switch(global.pl_character) {
+	case players.lyle_brary:	{sprite_index = spr_player_lyle_ov;		break;}
+	case players.paige_turner:	{sprite_index = spr_player_paige_ov;	break;}
+	case players.buck_wyrm:		{sprite_index = spr_player_wyrm_ov;		break;}
+}
+
+//Interact
 if(!instance_exists(obj_interact)) instance_create_layer(x,y,"Interact",obj_interact);

@@ -11,8 +11,8 @@
   "name":"obj_intro_cutscene",
   "overriddenProperties":[],
   "parent":{
-    "name":"1 - Intro Cutscene",
-    "path":"folders/Objects/Levels/1 - Intro Cutscene.yy",
+    "name":"2 - Intro Cutscene",
+    "path":"folders/Objects/Levels/2 - Intro Cutscene.yy",
   },
   "parentObjectId":null,
   "persistent":false,

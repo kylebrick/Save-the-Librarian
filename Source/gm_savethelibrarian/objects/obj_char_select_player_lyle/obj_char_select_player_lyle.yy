@@ -8,8 +8,8 @@
   "name":"obj_char_select_player_lyle",
   "overriddenProperties":[],
   "parent":{
-    "name":"2 - Character Select",
-    "path":"folders/Objects/Levels/2 - Character Select.yy",
+    "name":"3 - Character Select",
+    "path":"folders/Objects/Levels/3 - Character Select.yy",
   },
   "parentObjectId":{
     "name":"par_char_select_player",

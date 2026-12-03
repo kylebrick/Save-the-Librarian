@@ -11,7 +11,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Title",
-    "path":"folders/Objects/UI/Main Menu/Title.yy",
+    "path":"folders/Objects/Levels/1 - Main Menu/Title.yy",
   },
   "parentObjectId":null,
   "persistent":false,

@@ -42,7 +42,7 @@
         {"$GMImageLayer":"","%Name":"c2f5b95e-1e27-4d4b-ba43-5724345f8ed1","blendMode":0,"displayName":"conc_1","isLocked":false,"name":"c2f5b95e-1e27-4d4b-ba43-5724345f8ed1","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
         {"$GMImageLayer":"","%Name":"5c048f63-64a3-4b1c-b684-eaec4e365669","blendMode":0,"displayName":"icons","isLocked":false,"name":"5c048f63-64a3-4b1c-b684-eaec4e365669","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
         {"$GMImageLayer":"","%Name":"b25fe1aa-e0b8-4f9a-9ba1-641099852105","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"b25fe1aa-e0b8-4f9a-9ba1-641099852105","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
-      ],"name":"584a602a-349f-4f3f-8c7d-ab6caf8c5070","opacity":100.0,"resourceType":"GMImageFolderLayer","resourceVersion":"2.0","visible":false,},
+      ],"name":"584a602a-349f-4f3f-8c7d-ab6caf8c5070","opacity":100.0,"resourceType":"GMImageFolderLayer","resourceVersion":"2.0","visible":true,},
     {"$GMImageLayer":"","%Name":"2ce3356b-d970-48cb-a4e8-3b7ee5a450af","blendMode":0,"displayName":"bgr","isLocked":true,"name":"2ce3356b-d970-48cb-a4e8-3b7ee5a450af","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_main_menu_bgr",

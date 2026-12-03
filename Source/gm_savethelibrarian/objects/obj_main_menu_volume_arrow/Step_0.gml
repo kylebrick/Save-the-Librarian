@@ -2,6 +2,8 @@
 
 //Functions
 function _press_button() {
+	audio_play_sound(press_sfx,0,false);
+	
 	if(vol_bar != noone) {
 		scale_x = select_scale_x;
 		scale_y = select_scale_y;

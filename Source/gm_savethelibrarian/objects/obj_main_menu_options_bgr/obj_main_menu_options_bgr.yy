@@ -11,7 +11,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Options",
-    "path":"folders/Objects/UI/Main Menu/Options.yy",
+    "path":"folders/Objects/Levels/1 - Main Menu/Options.yy",
   },
   "parentObjectId":null,
   "persistent":false,
