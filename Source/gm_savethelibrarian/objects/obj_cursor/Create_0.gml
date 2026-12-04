@@ -10,6 +10,12 @@ pressing			= false;
 pressed				= false;
 press_delay			= 0.075;
 
+skip_counter		= 0;
+skip_counter_spd	= 1;
+skip_counter_stage	= 0;
+skip_counter_mult	= 40;
+skip_cutscene		= false;
+
 //Movement
 x_pos				= mouse_x;
 y_pos				= mouse_y;
@@ -36,6 +42,7 @@ cursor_grab_spr		= spr_cursor_grab;		cursor_grab_spr_spd		= 0.1;
 cursor_point_spr	= spr_cursor_point;		cursor_point_spr_spd	= 0.1;
 cursor_press_spr	= spr_cursor_press;		cursor_press_spr_spd	= 0.75;
 cursor_interact_spr	= spr_cursor_interact;	cursor_interact_spr_spd	= 0.1;
+cursor_intro_skip	= spr_cursor_intro_skip;
 
 //Pickup
 pickup_move_spd		= 0.1	;

@@ -6,12 +6,13 @@ switch(room) {
 		_move_cursor_to_mouse();
 		break;
 	}
-	case rm_002_intro_cutscene:		{type = 1
-		_move_cursor_to_mouse(); 
-		break;
-	}
 	case rm_001_main_menu:			{type = 1;
 		if(!pressing) _move_cursor_to_mouse(); 
+		break;
+	}
+	case rm_002_intro_cutscene:		{type = 1;
+		_move_cursor_to_mouse();
+		_skip_intro_cutscene();
 		break;
 	}
 	case rm_003_char_select:		{type = 1;
@@ -41,7 +42,6 @@ function _move_cursor_to_mouse() {
 	y		= y_pos						;
 }
 function _grid_cursor_input() {
-
 	if(scr_obj_ref_check(obj_player_ov,obj_grid)) {	
 		if(mouse_check_button_pressed(mb_left)) {
 			if(place_meeting(x,y,par_tile))	{
@@ -58,6 +58,11 @@ function _grid_cursor_input() {
 				}
 			}
 		}
+	}
+}
+function _skip_intro_cutscene() {
+	if(mouse_check_button(mb_left)) {
+		
 	}
 }
 
