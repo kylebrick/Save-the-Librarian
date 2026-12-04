@@ -50,7 +50,12 @@ if(awake) {
 			}
 			break;
 		}
-		case 3: { //Data
+		case 2: { //Start
+			image_index		= 0;
+			x				= lerp(x,x_to,move_spd);
+			y				= lerp(y,y_to,move_spd);
+			image_xscale	= lerp(image_xscale,1,scale_spd);
+			image_yscale	= lerp(image_yscale,1,scale_spd);			
 			break;	
 		}
 		default: break;

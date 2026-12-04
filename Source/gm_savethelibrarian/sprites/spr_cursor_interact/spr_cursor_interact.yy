@@ -28,8 +28,8 @@
   "nineSlice":null,
   "origin":9,
   "parent":{
-    "name":"UI",
-    "path":"folders/Sprites/UI.yy",
+    "name":"Cursor",
+    "path":"folders/Sprites/UI/Cursor.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

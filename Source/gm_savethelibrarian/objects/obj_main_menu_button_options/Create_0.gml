@@ -19,4 +19,10 @@ function _press_button() {
 	with(obj_main_menu_options_bgr) {
 		if(!alarm[0]) alarm[0] = global.game_spd*_del_sec;
 	}
+	with(obj_main_menu_checkbox_dithering) {
+		if(!alarm[0]) alarm[0] = global.game_spd*_del_sec;
+	}
+	with(obj_main_menu_checkbox_debug) {
+		if(!alarm[0]) alarm[0] = global.game_spd*_del_sec;
+	}
 }

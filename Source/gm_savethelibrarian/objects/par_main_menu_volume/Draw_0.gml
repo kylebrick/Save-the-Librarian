@@ -1,13 +1,14 @@
 ///@desc Title & Self
 
 //Title
+scr_set_global_font();
 switch(object_index) {
 	case obj_main_menu_volume_master:	{title = "Master Volume";		break;}
 	case obj_main_menu_volume_music:	{title = "Music";				break;}
 	case obj_main_menu_volume_sfx:		{title = "Sound FX";			break;}
 	default:							{								break;}
 }
-draw_set_color(c_black); draw_set_halign(fa_center);
+draw_set_color(c_white); draw_set_halign(fa_center);
 draw_text(x-txt_x_offset,y-txt_y_offset,title);
 draw_set_color(c_white); draw_set_halign(fa_left);
 

@@ -113,7 +113,7 @@
   "HTile":false,
   "layers":[
     {"$GMImageLayer":"","%Name":"cb688cfe-e0ed-4de2-a0d6-f2dc39292336","blendMode":0,"displayName":"text","isLocked":false,"name":"cb688cfe-e0ed-4de2-a0d6-f2dc39292336","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
-    {"$GMImageLayer":"","%Name":"603fcc97-bcba-40ed-971b-349be2f28d38","blendMode":0,"displayName":"dith","isLocked":false,"name":"603fcc97-bcba-40ed-971b-349be2f28d38","opacity":60.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"603fcc97-bcba-40ed-971b-349be2f28d38","blendMode":0,"displayName":"dith","isLocked":false,"name":"603fcc97-bcba-40ed-971b-349be2f28d38","opacity":60.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
   ],
   "name":"fnt_default",
   "nineSlice":null,

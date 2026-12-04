@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_main_menu_rock",
-    "path":"sprites/spr_main_menu_rock/spr_main_menu_rock.yy",
+    "name":"spr_main_menu_rocks",
+    "path":"sprites/spr_main_menu_rocks/spr_main_menu_rocks.yy",
   },
   "spriteMaskId":null,
   "visible":true,

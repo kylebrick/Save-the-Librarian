@@ -85,7 +85,7 @@ function _state_grid()		{
 	}
 }
 function _state_puzzle()	{
-	sprite_index = cursor_puzzle_spr;
+	sprite_index = cursor_default_spr;
 	image_index	 = 0;
 	
 	//Not holding any pickup object

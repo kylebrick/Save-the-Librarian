@@ -8,7 +8,7 @@ button				= noone;
 can_press			= true;
 pressing			= false;
 pressed				= false;
-press_delay			= 0.1;
+press_delay			= 0.075;
 
 //Movement
 x_pos				= mouse_x;
