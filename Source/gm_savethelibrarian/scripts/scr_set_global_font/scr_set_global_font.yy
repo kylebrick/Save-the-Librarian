@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"scr_set_global_font",
   "parent":{
-    "name":"Scripts",
-    "path":"folders/Scripts.yy",
+    "name":"Macro",
+    "path":"folders/Scripts/Macro.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

@@ -35,5 +35,3 @@ switch(state) {
 		break;
 	}
 }
-
-scr_debug_msg("fade",fade);

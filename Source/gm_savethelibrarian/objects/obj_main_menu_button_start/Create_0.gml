@@ -8,7 +8,8 @@ function _press_button() {
 	//Start Game
 	if(!instance_exists(obj_transition)) {
 		
-		with(par_main_menu_button) state = 2;
+		with(par_main_menu_button)	state		= 2;
+		with(obj_cursor)			game_start	= true;
 		
 		audio_stop_all();
 		audio_play_sound(sfx_button_select,0,false);

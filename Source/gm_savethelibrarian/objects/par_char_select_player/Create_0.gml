@@ -1,7 +1,7 @@
 ///@desc Init
 
 x_to				= xstart		;
-y_to				= ystart-104	;
+y_to				= ystart-103	;
 
 move_spd			= 0.03			;
 move_off			= 168			;

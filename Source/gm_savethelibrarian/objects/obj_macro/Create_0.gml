@@ -25,6 +25,7 @@ global.pickup				= noone											;
 global.cursor				= obj_cursor									;
 
 global.font_main			= font_add_sprite(fnt_main,			32,true,1)	;
+global.font_main_dith		= font_add_sprite(fnt_main_dith,	32,true,1)	;
 global.font_default			= font_add_sprite(fnt_default,		32,true,1)	;
 global.font_default_dith	= font_add_sprite(fnt_default_dith,	32,true,1)	;
 

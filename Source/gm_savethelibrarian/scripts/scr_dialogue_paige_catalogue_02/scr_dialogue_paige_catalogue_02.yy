@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_dialogue_paige_catalogue_02",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_dialogue_paige_catalogue_02",
+  "parent":{
+    "name":"Cat-A-Logue",
+    "path":"folders/Scripts/Dialogue/Cat-A-Logue.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

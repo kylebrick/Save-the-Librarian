@@ -3,7 +3,8 @@
 //Cast Registry
 #region
 
-cast = {};
+cast		= {};
+cast_pl		= "";
 
 function char_register(_name,_font,_voice,_portrait) {
 			cast[$ _name] = new character(_name,_font,_voice,_portrait);

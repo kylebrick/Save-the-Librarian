@@ -1,14 +1,8 @@
 function _trigger() {
-	var _lyle		= global.director.char_get_name("lyle_brary")	;
-	var _archie		= global.director.char_get_name("archie_ives")	;
-	scr_create_textbox(_lyle,_archie,
-		[
-			[_archie,"Did you remember to bring your lunchbox, Lyle?"],
-			[_lyle,"I think I may have dropped it into the void."],
-			[_archie,"...oh. Uh...huh..."],
-			[_lyle,"Will you be my lunchbox, Archie?"],
-			[_archie,"Not a chance. Now, solve this puzzle!"]
-		],
-		function() {room_goto(rm_005_puzzle);}
-	);
+	
+	switch(obj_player_ov.sprite_index) {
+		case spr_player_lyle_ov:	{scr_dialogue_lyle_archie_01();		break;}
+		case spr_player_paige_ov:	{scr_dialogue_paige_archie_01();	break;}
+		case spr_player_wyrm_ov:	{scr_dialogue_wyrm_archie_01();		break;}
+	}
 }

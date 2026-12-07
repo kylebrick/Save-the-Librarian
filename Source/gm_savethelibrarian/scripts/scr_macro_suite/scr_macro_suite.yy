@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"scr_macro_suite",
   "parent":{
-    "name":"Scripts",
-    "path":"folders/Scripts.yy",
+    "name":"Macro",
+    "path":"folders/Scripts/Macro.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

@@ -7,12 +7,11 @@ switch(room) {
 		break;
 	}
 	case rm_001_main_menu:			{type = 1;
-		if(!pressing) _move_cursor_to_mouse(); 
+		if(!pressing) _move_cursor_to_mouse();
 		break;
 	}
 	case rm_002_intro_cutscene:		{type = 1;
 		_move_cursor_to_mouse();
-		_skip_intro_cutscene();
 		break;
 	}
 	case rm_003_char_select:		{type = 1;
@@ -58,11 +57,6 @@ function _grid_cursor_input() {
 				}
 			}
 		}
-	}
-}
-function _skip_intro_cutscene() {
-	if(mouse_check_button(mb_left)) {
-		
 	}
 }
 

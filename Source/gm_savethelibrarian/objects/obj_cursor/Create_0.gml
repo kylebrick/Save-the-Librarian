@@ -15,6 +15,7 @@ skip_counter_spd	= 1;
 skip_counter_stage	= 0;
 skip_counter_mult	= 40;
 skip_cutscene		= false;
+game_start			= false;
 
 //Movement
 x_pos				= mouse_x;
@@ -35,6 +36,7 @@ alpha				= 0;
 alpha_min			= 0.65;
 alpha_max			= 1;
 alpha_spd			= 0.45;
+alpha_spd_fade_out	= 0.06;
 image_speed			= 0;
 
 cursor_default_spr	= spr_cursor;

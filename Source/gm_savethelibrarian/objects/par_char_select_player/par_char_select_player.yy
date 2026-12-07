@@ -13,7 +13,10 @@
     "name":"3 - Character Select",
     "path":"folders/Objects/Levels/3 - Character Select.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"par_button",
+    "path":"objects/par_button/par_button.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

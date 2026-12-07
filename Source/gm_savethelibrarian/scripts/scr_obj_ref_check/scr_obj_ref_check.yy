@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"scr_obj_ref_check",
   "parent":{
-    "name":"Scripts",
-    "path":"folders/Scripts.yy",
+    "name":"Misc.",
+    "path":"folders/Scripts/Misc..yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

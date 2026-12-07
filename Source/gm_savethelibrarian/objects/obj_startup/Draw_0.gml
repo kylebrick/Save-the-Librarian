@@ -1,6 +1,6 @@
 ///@desc Startup Text
 
-draw_set_font(global.font_main);
+draw_set_font(global.font_main_dith);
 draw_text_transformed_colour(
 	room_width/5,room_height/2.2,
 	"Press Any Button to Start",

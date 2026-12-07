@@ -39,7 +39,7 @@
 
 	//Backdrop
 	backdrop_alpha			= 0;
-	backdrop_alpha_max		= 0.25;
+	backdrop_alpha_max		= 0.35;
 
 #endregion
 

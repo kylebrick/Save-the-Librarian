@@ -27,7 +27,55 @@ switch(type) {
 function _state_default()	{
 
 	//Intro Skip
-	if(room == rm_002_intro_cutscene) {
+	if		(room == rm_001_main_menu)		{
+		if(!pressing) {
+			if(_touching_button()) {
+				_alpha_incr(); _scale_incr();
+				sprite_index	= cursor_point_spr;
+				image_speed		= cursor_point_spr_spd;
+			
+				if(can_press) {
+					if(mouse_check_button_pressed(mb_left)) {
+						button		= instance_nearest(x,y,par_button);
+						pressing	= true;
+						can_press	= false;
+					}
+				}
+			}
+			else {
+				if(game_start) {	//Game Start
+					if(alpha > 0) alpha -= alpha_spd_fade_out;
+					sprite_index	= cursor_default_spr;
+					image_index		= 0;
+				}
+				else {				//Init Appear	
+					if(alpha < alpha_min) alpha += alpha_spd;
+					_alpha_decr(); _scale_decr();
+					sprite_index	= cursor_default_spr;
+					image_index		= 0;
+				}
+			}
+		}
+		else {
+			sprite_index = cursor_press_spr;
+			if(image_index >= 1) && (image_index < 2) {
+				if(!pressed) {
+					with(button) _press_button();
+					pressed = true;
+				}
+			}
+			else if(image_index >= image_number-1) {
+				image_index = image_number-1;
+				image_speed	= 0;
+			
+				button	 = noone;
+				pressing = false;
+				if(!alarm[0]) alarm[0] = global.game_spd*press_delay;
+			}
+			else image_speed = cursor_press_spr_spd;
+		}		
+	}
+	else if	(room == rm_002_intro_cutscene) {
 		image_speed		= 0;
 		sprite_index	= cursor_intro_skip;
 		if(!skip_cutscene) {

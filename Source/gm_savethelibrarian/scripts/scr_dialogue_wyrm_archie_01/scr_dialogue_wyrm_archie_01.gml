@@ -1,0 +1,14 @@
+function scr_dialogue_wyrm_archie_01(){
+	var _pl			= global.director.char_get_name("buck_wyrm")	;
+	var _archie		= global.director.char_get_name("archie_ives")	;
+	scr_create_textbox(_pl,_archie,
+		[
+			[_archie,	"Did you remember to bring your lunchbox, Lyle?"],
+			[_pl,		"I think I may have dropped it into the void."],
+			[_archie,	"...oh. Uh...huh..."],
+			[_pl,		"Will you be my lunchbox, Archie?"],
+			[_archie,	"Not a chance. Now, solve this puzzle!"]
+		],
+		function() {room_goto(rm_005_puzzle);}
+	);	
+}
