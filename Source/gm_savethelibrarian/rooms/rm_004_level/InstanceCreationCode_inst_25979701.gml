@@ -1,12 +1,7 @@
 function _trigger() {
-	var _lyle		= global.director.char_get_name("lyle_brary")	;
-	var _ms_info	= global.director.char_get_name("miss_info" )	;
-	scr_create_textbox(_lyle,_ms_info,
-		[
-			[_ms_info,"Hee hee. So, I guess the textbox is working after all, eh?"],
-			[_lyle,"This madness has to end, Miss Information!"],
-			[_ms_info,"I agree. Let's see what you're made of, kid."],
-		],
-		function() {room_goto(rm_005_puzzle);}
-	);
+	switch(obj_player_ov.sprite_index) {
+		case spr_player_lyle_ov:	{scr_dialogue_lyle_miss_info_01();	break;}
+		case spr_player_paige_ov:	{scr_dialogue_paige_miss_info_01();	break;}
+		case spr_player_wyrm_ov:	{scr_dialogue_wyrm_miss_info_01();	break;}
+	}
 }

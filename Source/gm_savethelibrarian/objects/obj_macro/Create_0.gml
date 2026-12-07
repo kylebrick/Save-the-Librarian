@@ -7,7 +7,7 @@ global.debug				= obj_debug										;
 global.camera				= obj_camera									;
 global.maestro				= obj_maestro									;
 global.textbox				= obj_textbox									;
-global.director				= obj_director									;
+	global.director				= obj_director									;
 global.resolution			= obj_resolution								;
 global.collision_map		= obj_trigger_map								;
 

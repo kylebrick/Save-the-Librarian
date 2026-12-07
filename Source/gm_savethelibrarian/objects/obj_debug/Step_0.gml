@@ -1,20 +1,79 @@
 ///@desc Debug Commands
 
-if(keyboard_check_pressed		(vk_escape))	game_end()						;	//End Game.
-if(keyboard_check_pressed		(ord("Q")))		game_restart()					;	//Restart (Game).
-if(keyboard_check_pressed		(ord("R")))		room_restart()					;	//Restart (Room).
-if(keyboard_check_pressed		(vk_tab))		{									//Skip Main Menu.
-	audio_stop_all(); room_goto(rm_003_char_select);
+//Input
+#region
+
+var _key_toggle			= keyboard_check_pressed(192);
+var _key_quick_start	= keyboard_check_pressed(vk_tab);
+var _key_game_end		= keyboard_check_pressed(vk_escape);
+var _key_game_restart	= keyboard_check_pressed(ord("Q"));
+var _key_room_restart	= keyboard_check_pressed(ord("R"));
+var _key_txt_dith		= keyboard_check_pressed(ord("T"));	
+
+#endregion
+
+//State Machine
+switch(global.debug_commands) {			
+	case true:  {
+		if(_key_toggle)			_debug_cmd_toggle();
+		if(_key_quick_start)	_debug_cmd_quick_start();
+		if(_key_game_end)		_debug_cmd_game_end();
+		if(_key_game_restart)	_debug_cmd_game_restart();
+		if(_key_room_restart)	_debug_cmd_room_restart();
+		if(_key_txt_dith)		_debug_cmd_txt_dither();
+		break;
+	}
+	case false: {
+		if(_key_toggle)			_debug_cmd_toggle();
+		break;
+	}
+	default: break;
 }
-if(keyboard_check_pressed		(192	))		{									//Toggle Macro Suit Visible.
-	audio_play_sound(sfx_button_select,0,false);
+
+//Functions
+#region
+
+function _debug_cmd_toggle()		{ //Toggle Debug Commands
 	switch(global.debug_commands) {
 		case true:	{global.debug_commands = false; break;}
 		case false: {global.debug_commands = true;	break;}
 		default:	{								break;}
 	}
 	with(obj_main_menu_checkbox_debug) pressed = global.debug_commands;
+	audio_play_sound(sfx_button_select,0,false);
 }
+function _debug_cmd_quick_start()	{ //Quick Start -> Character Select
+	audio_stop_all();
+	global.pl_character = noone;
+	room_goto(rm_003_char_select);
+}
+function _debug_cmd_game_end()		{ //End Game
+	audio_stop_all();
+	game_end();
+}
+function _debug_cmd_game_restart()	{ //Restart Game
+	audio_stop_all();
+	game_restart();
+}
+function _debug_cmd_room_restart()	{ //Restart Room
+	audio_stop_all();
+	room_restart();
+}
+function _debug_cmd_txt_dither()	{ //Text Dither
+	switch(global.font_dithering) {
+		case true:	{global.font_dithering = false; break;}
+		case false: {global.font_dithering = true;	break;}
+		default:	{								break;}
+	}
+	with(obj_main_menu_checkbox_dithering) pressed = global.font_dithering;
+	audio_play_sound(sfx_button_select,0,false);
+}
+	
+#endregion
+
+//Unused
+#region
+/*
 if(keyboard_check_pressed		(ord("Y")))		{									//Spawn Cutscene.
 	if(!instance_exists(obj_cutscene)) instance_create_layer(global.game_width-36,y,"Macro",obj_cutscene);
 }
@@ -30,3 +89,5 @@ if(keyboard_check_pressed		(ord("T")))		{									//Spawn Textbox.
 			function() {room_goto(rm_005_puzzle);}
 		);
 }
+*/
+#endregion
