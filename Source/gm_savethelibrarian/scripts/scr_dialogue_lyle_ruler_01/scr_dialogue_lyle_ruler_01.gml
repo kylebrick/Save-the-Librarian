@@ -11,6 +11,6 @@ function scr_dialogue_lyle_ruler_01(){
 			[_pl,	"You know, as a ruler, I figured you'd be a bit more measured."],
 			[_ruler,"Silence, fool! And kneel before my puzzle mastery."]
 		],
-		function() {room_goto(rm_005_puzzle);}
+		function() {room_goto(rm_005a_puzzle_brooke);}
 	);	
 }

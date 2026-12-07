@@ -17,6 +17,9 @@ skip_counter_mult	= 40;
 skip_cutscene		= false;
 game_start			= false;
 
+//Grid
+hover_tile			= noone;
+
 //Movement
 x_pos				= mouse_x;
 y_pos				= mouse_y;
@@ -39,11 +42,12 @@ alpha_spd			= 0.45;
 alpha_spd_fade_out	= 0.06;
 image_speed			= 0;
 
-cursor_default_spr	= spr_cursor;
-cursor_grab_spr		= spr_cursor_grab;		cursor_grab_spr_spd		= 0.1;
-cursor_point_spr	= spr_cursor_point;		cursor_point_spr_spd	= 0.1;
+cursor_default_spr	= spr_cursor;			cursor_default_spr_spd	= 0;
+cursor_grab_spr		= spr_cursor_grab;		cursor_grab_spr_spd		= 0;
+cursor_point_spr	= spr_cursor_point;		cursor_point_spr_spd	= 0;
 cursor_press_spr	= spr_cursor_press;		cursor_press_spr_spd	= 0.75;
 cursor_interact_spr	= spr_cursor_interact;	cursor_interact_spr_spd	= 0.1;
+cursor_block_spr	= spr_cursor_block;		cursor_block_spr_spd	= 0;
 cursor_intro_skip	= spr_cursor_intro_skip;
 
 //Pickup

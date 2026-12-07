@@ -7,8 +7,10 @@ function scr_dialogue_lyle_archie_01(){
 			[_pl,		"I think I may have dropped it into the void."],
 			[_archie,	"...oh. Uh...huh..."],
 			[_pl,		"Will you be my lunchbox, Archie?"],
-			[_archie,	"Not a chance. Now, solve this puzzle!"]
+			[_archie,	"Not a chance. But I can open the way! Good luck!"]
 		],
-		function() {room_goto(rm_005_puzzle);}
+		function() {
+			with(inst_7F83F876) _trigger();
+		}
 	);
 }

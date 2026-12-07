@@ -28,5 +28,13 @@ char_register("miss_info",		global.font_default,sfx_msg,spr_npc_miss_info_portr_
 #endregion
 
 //Positions
-room_init_pos_x = 232;
-room_init_pos_y = 248;
+cam_init_pos_x		= 180;
+cam_init_pos_y		= 180;
+pl_ov_pos_spawn_x	= 136;
+pl_ov_pos_spawn_y	= 168;
+
+//Cutscenes
+brooke_puzzle		= false; brooke_puzzle_return_dialogue		= false;
+catalogue_puzzle	= false; catalogue_puzzle_return_dialogue	= false;
+ruler_puzzle		= false;
+miss_info_puzzle	= false;

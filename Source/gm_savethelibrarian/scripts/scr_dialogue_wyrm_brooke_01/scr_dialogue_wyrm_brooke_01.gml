@@ -10,6 +10,9 @@ function scr_dialogue_wyrm_brooke_01(){
 			[_pl,		"...wait, what kind of noises do snails make anyway?"],
 			[_brooke,	"*pulls puzzle from the abyss to be solved*"]
 		],
-		function() {room_goto(rm_005_puzzle);}
+		function() {
+			audio_stop_all(); global.pl_control_ui = true;
+			room_goto(rm_005a_puzzle_brooke);
+		}
 	);		
 }

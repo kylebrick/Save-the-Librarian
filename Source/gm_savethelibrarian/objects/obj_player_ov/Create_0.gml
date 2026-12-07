@@ -19,4 +19,4 @@ switch(global.pl_character) {
 }
 
 //Interact
-if(!instance_exists(obj_interact)) instance_create_layer(x,y,"Interact",obj_interact);
+//if(!instance_exists(obj_interact)) instance_create_layer(x,y,"Interact",obj_interact);

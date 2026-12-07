@@ -1,4 +1,4 @@
 ///@desc Change Direction
 
-image_index = face_dir;
+image_xscale = face_dir;
 draw_self();

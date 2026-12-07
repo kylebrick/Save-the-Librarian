@@ -4,10 +4,7 @@
 _draw_grid_lines(grid_w,grid_h,grid_alpha);
 
 //Capture Path -> Determine if Valid
-if(scr_obj_ref_check(
-	obj_player_ov,par_tile,
-	obj_tile_move,obj_tile_col,obj_tile_gap,
-	obj_tile_interact,obj_tile_trigger)) {
+if(scr_obj_ref_check(obj_player_ov,par_tile)) {
 	
 	//Vars
 	#region
@@ -24,11 +21,15 @@ if(scr_obj_ref_check(
 	//Debug Draw
 	var _off = 8;
 	var _wid = 1;
-	draw_set_alpha(0.25);
-	draw_rectangle_colour	(_cx-_off,_cy-_off,_cx+_off,_cy+_off,c_red,c_red,c_red,c_red,false);
-	draw_line_width_colour	(_px,_py,_cx,_cy,_wid,c_purple,c_purple);
+	draw_set_alpha(grid_alpha_cur);
+	draw_rectangle_colour(
+		_cx-_off,_cy-_off,_cx+_off,_cy+_off,
+		grid_col,grid_col,grid_col,grid_col,
+		false
+	);
 	draw_set_alpha(1);
 	
+	/*
 	//Capture Collision List
 	var _valid_tile;
 	var _list = ds_list_create();
@@ -70,8 +71,9 @@ if(scr_obj_ref_check(
 			draw_set_color(c_white); draw_set_alpha(1);		
 		};
 	}
+	*/
 }
-
+   
 //Functions
 function _draw_grid_lines(_grid_w,_grid_h,_alpha) {
 	for(var _i=0;_i<_grid_w;_i++) {

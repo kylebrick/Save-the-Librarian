@@ -13,12 +13,19 @@ draw_sprite_ext(
 #endregion
 
 //Type
-switch(type) {
-	case 0:  {					break;}
-	case 1:  {_state_default();	break;}
-	case 2:  {_state_grid();	break;}
-	case 3:  {_state_puzzle();	break;}
-	default: {					break;}
+if(global.pl_control_ui) {
+	switch(type) {
+		case 0:  {					break;}
+		case 1:  {_state_default();	break;}
+		case 2:  {_state_grid();	break;}
+		case 3:  {_state_puzzle();	break;}
+		default: {					break;}
+	}
+}
+else {
+	sprite_index	= cursor_default_spr;
+	image_speed		= cursor_default_spr_spd;
+	if(alpha > 0) alpha -= alpha_spd;		
 }
 
 //Functions
@@ -147,11 +154,38 @@ function _state_default()	{
 }
 function _state_grid()		{
 
-	if(_touching_button()) {
-		_alpha_incr();
-		_scale_incr();
-		sprite_index	= cursor_point_spr;
-		image_speed		= cursor_point_spr_spd;
+	if(_touching_tile()) {
+		
+		
+		var _inst = instance_place(x,y,par_tile);
+		if(_inst != noone) {
+			switch(_inst.object_index) {
+				case obj_tile_move: {
+					_alpha_incr(); _scale_incr();
+					sprite_index	= cursor_point_spr;
+					image_speed		= cursor_point_spr_spd;
+					break;	
+				}
+				case obj_tile_col: {
+					_alpha_decr(); _scale_decr();
+					sprite_index	= cursor_block_spr;
+					image_speed		= cursor_block_spr_spd;
+					break;	
+				}
+				case obj_tile_interact: {
+					_alpha_incr(); _scale_incr();
+					sprite_index	= cursor_interact_spr;
+					image_speed		= cursor_interact_spr_spd;
+					break;	
+				}
+				default: {
+					_alpha_decr(); _scale_decr();
+					sprite_index	= cursor_default_spr;
+					image_speed		= cursor_default_spr_spd;
+					break;
+				}
+			}
+		}
 	}
 	else {
 		//Init Appear
@@ -190,12 +224,12 @@ function _state_puzzle()	{
 	}
 	//Currently holding a pickup object
 	else if(global.pickup != noone) {	//Holding
-		_alpha_incr();
-		_scale_incr();
-		image_index = 1;
+		_alpha_incr(); _scale_incr();
+		sprite_index = spr_cursor_grab;
 		if(mouse_check_button_released(mb_left)) {
 			with(global.pickup) snap_attempt();
 			global.pickup = noone;
+			sprite_index = spr_cursor;
 		}
 	}
 }
@@ -222,6 +256,10 @@ function _state_puzzle()	{
 	}
 	function _touching_button()		{		
 		if	(place_meeting(x,y,par_button))	return true;
+		else								return false;		
+	}
+	function _touching_tile()		{		
+		if	(instance_place(x,y,par_tile))	return true;
 		else								return false;		
 	}
 	#endregion

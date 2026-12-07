@@ -65,7 +65,7 @@ pause_time_period		= 1;
 pause_time_exclaim		= 24;
 pause_time_question		= 1;
 key_interact			= ord("Z");
-global.pl_control_ov	= false;
+global.pl_control_ui	= false;
 
 #endregion
 

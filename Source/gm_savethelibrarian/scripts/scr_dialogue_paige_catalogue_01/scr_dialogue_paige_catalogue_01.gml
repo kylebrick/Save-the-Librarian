@@ -15,6 +15,9 @@ function scr_dialogue_paige_catalogue_01(){
 			[_pl,	"Can I solve the puzzle please?"],
 			[_cat,	"So impatient. Alright. A brain-tingler' for you then."],
 		],
-		function() {room_goto(rm_005_puzzle);}
+		function() {
+			audio_stop_all(); global.pl_control_ui = true;
+			room_goto(rm_005b_puzzle_catalogue);
+		}
 	);	
 }

@@ -21,6 +21,7 @@ if	(keyboard_check_pressed(key_interact) ||
 		else {
 			if(!_dialogue_line_load(dialogue_line+1)) {
 				global.pl_control_ov = true;						//Return player control.
+				global.pl_control_ui = true;						//Return player control.
 				if(is_method(dialogue_end_scr)) dialogue_end_scr();	//If detected -> run end script.
 				instance_destroy();									//Read line -> destroy.
 			}
