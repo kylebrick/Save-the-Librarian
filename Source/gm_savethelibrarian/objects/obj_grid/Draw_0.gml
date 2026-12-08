@@ -18,60 +18,18 @@ if(scr_obj_ref_check(obj_player_ov,par_tile)) {
 	
 	#endregion
 	
-	//Debug Draw
-	var _off = 8;
-	var _wid = 1;
-	draw_set_alpha(grid_alpha_cur);
-	draw_rectangle_colour(
-		_cx-_off,_cy-_off,_cx+_off,_cy+_off,
-		grid_col,grid_col,grid_col,grid_col,
-		false
-	);
-	draw_set_alpha(1);
-	
-	/*
-	//Capture Collision List
-	var _valid_tile;
-	var _list = ds_list_create();
-	var _numb = collision_line_list(_px,_py,_cx,_cy,par_tile,true,true,_list,true);
-	if(_numb > 0) {
-		for(var _i=0;_i<_numb;_i++) {
-			
-			draw_set_color(c_white);
-			draw_set_alpha(1-(_i*0.1));
-			var _tile_id	  = -1;					  _tile_id		= (_list[| _i  ]).object_index;
-			var _prev_tile_id = -1; if(_i >= 1		) _prev_tile_id = (_list[| _i-1]).object_index;
-			var _next_tile_id = -1; if(_i < _numb-1	) _next_tile_id	= (_list[| _i+1]).object_index;
-
-			last_valid_x = -1;
-			last_valid_y = -1;
-			if (_tile_id == obj_tile_col) || (_tile_id == obj_tile_gap) 
-			|| (_tile_id == obj_tile_interact) {
-				if(_prev_tile_id != -1) {
-					if(_prev_tile_id == obj_tile_move) {
-						last_valid_x = _prev_tile_id.x;
-						last_valid_y = _prev_tile_id.y;
-					}
-				}
-			}
-			
-			//DEBUG
-			switch((_list[| _i]).object_index) {
-				case obj_tile_move:		{draw_set_color(c_lime	 ); break;}
-				case obj_tile_col:		{draw_set_color(c_red	 ); break;}
-				case obj_tile_gap:		{draw_set_color(c_fuchsia); break;}
-				case obj_tile_interact:	{draw_set_color(c_aqua	 ); break;}
-				case obj_tile_trigger:	{draw_set_color(c_yellow ); break;}
-				default:				{							break;}	
-			}
-			var _offset	= global.grid_size/2;
-			var _x		= _list[| _i].x;
-			var _y		= _list[| _i].y;
-			draw_rectangle(_x-_offset,_y-_offset,_x+_offset,_y+_offset,false);
-			draw_set_color(c_white); draw_set_alpha(1);		
-		};
+	//Highlight
+	if(global.pl_control_ui) {
+		var _off = 8;
+		var _wid = 1;
+		draw_set_alpha(grid_alpha_cur);
+		draw_rectangle_colour(
+			_cx-_off,_cy-_off,_cx+_off,_cy+_off,
+			grid_col,grid_col,grid_col,grid_col,
+			false
+		);
+		draw_set_alpha(1);
 	}
-	*/
 }
    
 //Functions

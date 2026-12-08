@@ -3,7 +3,7 @@
 with(obj_player_ov) other.cam_follow = self;
 
 //Update Destination
-if(instance_exists(cam_follow)) || (cam_follow != noone) {
+if(instance_exists(cam_follow)) {
 	x_to = cam_follow.x;
 	y_to = cam_follow.y;
 }

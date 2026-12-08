@@ -39,35 +39,8 @@ switch(room) {
 			}
 		}
 		
-		//Player Init Position
-		with(obj_player_ov) {
-			x = other.pl_ov_pos_spawn_x;
-			y = other.pl_ov_pos_spawn_y;
-		}
-
-		//Cursor Init Position
-		with(obj_cursor) {
-			x = mouse_x+obj_camera.x_pos;
-			y = mouse_y+obj_camera.y_pos;
-		}
-		
-		//Camera Init Position
-		with(obj_camera) {
-			x_pos = other.cam_init_pos_x;
-			y_pos = other.cam_init_pos_y;
-			camera_set_view_pos(cam,x_pos-(cam_w/2),y_pos-(cam_h/2));
-		}
-		
 		//Dialogue
-		if(brooke_puzzle)		{
-			if(!brooke_puzzle_return_dialogue) {brooke_puzzle_return_dialogue = true;
-				switch(obj_player_ov.sprite_index) {
-					case spr_player_lyle_ov:	{scr_dialogue_lyle_brooke_02 ();	break;}
-					case spr_player_paige_ov:	{scr_dialogue_paige_brooke_02();	break;}
-					case spr_player_wyrm_ov:	{scr_dialogue_wyrm_brooke_02 ();	break;}
-				}
-			}
-			
+		if(archie_ives)			{
 			//Destroy Barriers
 			instance_destroy(inst_207DB207);
 			instance_destroy(inst_6FE6250);
@@ -79,6 +52,25 @@ switch(room) {
 			//Destroy Triggers
 			instance_destroy(inst_47957D95);
 			instance_destroy(inst_7F83F876);
+		}
+		if(brooke_puzzle)		{
+			if(!brooke_puzzle_return_dialogue) {brooke_puzzle_return_dialogue = true;
+				switch(obj_player_ov.sprite_index) {
+					case spr_player_lyle_ov:	{scr_dialogue_lyle_brooke_02 ();	break;}
+					case spr_player_paige_ov:	{scr_dialogue_paige_brooke_02();	break;}
+					case spr_player_wyrm_ov:	{scr_dialogue_wyrm_brooke_02 ();	break;}
+				}
+			}
+			
+			//Destroy Barriers
+			instance_destroy(inst_525AE4FB);
+			instance_destroy(inst_66CFB39);
+			instance_destroy(inst_78B59316);
+			instance_destroy(inst_7E6109A0);
+			instance_destroy(inst_1F1A9838);
+			instance_destroy(inst_5FF36960);
+			
+			//Destroy Triggers
 			instance_destroy(inst_4C1C5CF4);
 		}
 		if(catalogue_puzzle)	{catalogue_puzzle	= false;
@@ -116,9 +108,34 @@ switch(room) {
 				case spr_player_wyrm_ov:	{scr_dialogue_wyrm_brooke_01 ();	break;}
 			}
 		}
+			
+		//Player Init Position
+		with(obj_player_ov) {
+			x = other.pl_ov_pos_spawn_x;
+			y = other.pl_ov_pos_spawn_y;
+		}
+
+		//Cursor Init Position
+		with(obj_cursor) {
+			x = mouse_x+obj_camera.x_pos;
+			y = mouse_y+obj_camera.y_pos;
+		}
+		
+		//Camera Init Position
+		with(obj_camera) {
+			x_pos = other.cam_init_pos_x;
+			y_pos = other.cam_init_pos_y;
+			camera_set_view_pos(cam,x_pos-(cam_w/2),y_pos-(cam_h/2));
+		}
 		break;
 	}
 	case rm_005a_puzzle_brooke:		{
+
+		//Cursor Init Position
+		with(obj_cursor) {
+			x = mouse_x+obj_camera.x_pos;
+			y = mouse_y+obj_camera.y_pos;
+		}
 
 		//Room Music
 		with(obj_maestro) {
@@ -130,6 +147,12 @@ switch(room) {
 	}
 	case rm_005b_puzzle_catalogue:	{
 
+		//Cursor Init Position
+		with(obj_cursor) {
+			x = mouse_x+obj_camera.x_pos;
+			y = mouse_y+obj_camera.y_pos;
+		}
+
 		//Room Music
 		with(obj_maestro) {
 			if(audio_group_is_loaded(audiogroup_music)) {
@@ -140,6 +163,12 @@ switch(room) {
 	}
 	case rm_005c_puzzle_ruler:		{
 
+		//Cursor Init Position
+		with(obj_cursor) {
+			x = mouse_x+obj_camera.x_pos;
+			y = mouse_y+obj_camera.y_pos;
+		}
+
 		//Room Music
 		with(obj_maestro) {
 			if(audio_group_is_loaded(audiogroup_music)) {
@@ -149,6 +178,12 @@ switch(room) {
 		break;
 	}
 	case rm_005d_puzzle_miss_info:	{
+
+		//Cursor Init Position
+		with(obj_cursor) {
+			x = mouse_x+obj_camera.x_pos;
+			y = mouse_y+obj_camera.y_pos;
+		}
 
 		//Room Music
 		with(obj_maestro) {

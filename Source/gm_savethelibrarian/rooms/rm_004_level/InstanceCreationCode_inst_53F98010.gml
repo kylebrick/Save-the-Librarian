@@ -8,5 +8,6 @@ function _trigger() {
 	instance_destroy(inst_1F1A9838);
 	instance_destroy(inst_5FF36960);
 	
+	obj_director.brooke_puzzle = true;
 	global.pl_control_ui = true;
 }

@@ -34,6 +34,7 @@ pl_ov_pos_spawn_x	= 136;
 pl_ov_pos_spawn_y	= 168;
 
 //Cutscenes
+archie_ives			= false;
 brooke_puzzle		= false; brooke_puzzle_return_dialogue		= false;
 catalogue_puzzle	= false; catalogue_puzzle_return_dialogue	= false;
 ruler_puzzle		= false;

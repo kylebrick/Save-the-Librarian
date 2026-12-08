@@ -2,15 +2,14 @@
 
 puzzle		 = 0;
 puzzle_names = [
-	"init"				,
-	"thesis statement"	,
-	"sort keywords"		,
-	"peer review"		,
-	"paper structure"	,
-	"parse quotes"		,
-	"methodology"		,
-	"citing source"		,
-	"physical journal"
+	"Puzzle #1 - Forming a Thesis Statement",
+	"Puzzle #2 - Crafting Keywords",
+	"Puzzle #3 - Finding Peer Reviewed Articles",
+	"Puzzle #4 - Develop the Structure of Your Paper",
+	"Puzzle #5 - Parsing a Quote",
+	"Puzzle #6 - Methodology",
+	"Puzzle #7 - Citing Your Sources",
+	"Puzzle #8 - Finding a Physical Journal",
 ];
 
 //1 - Thesis Statement;

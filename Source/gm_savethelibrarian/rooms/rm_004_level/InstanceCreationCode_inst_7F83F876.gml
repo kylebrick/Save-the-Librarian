@@ -9,5 +9,6 @@ function _trigger() {
 	instance_destroy(inst_56456543);
 	instance_destroy(inst_9229A0B);
 	
-	global.pl_control_ui = true;
+	obj_director.archie_ives	= true;
+	global.pl_control_ui		= true;
 }

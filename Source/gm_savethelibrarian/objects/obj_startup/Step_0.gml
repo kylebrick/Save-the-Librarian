@@ -14,14 +14,16 @@ switch(state) {
 	default: break;
 }
 
-if(load_ready) && (keyboard_check_pressed(vk_anykey)) {
-	if	(instance_exists(obj_macro))				&&
-		(instance_exists(obj_camera))				&&
-		(instance_exists(obj_director))				&&
-		(instance_exists(obj_maestro))				&&
-		(audio_group_is_loaded(audiogroup_default)) &&
-		(audio_group_is_loaded(audiogroup_music))	&&
-		(audio_group_is_loaded(audiogroup_sfx)) {
-			room_goto_next();
+if(load_ready) && (!keyboard_check(vk_shift)) {
+	if(keyboard_check_pressed(vk_anykey)) {
+		if	(instance_exists(obj_macro))				&&
+			(instance_exists(obj_camera))				&&
+			(instance_exists(obj_director))				&&
+			(instance_exists(obj_maestro))				&&
+			(audio_group_is_loaded(audiogroup_default)) &&
+			(audio_group_is_loaded(audiogroup_music))	&&
+			(audio_group_is_loaded(audiogroup_sfx)) {
+				room_goto_next();
+		}
 	}
 }
