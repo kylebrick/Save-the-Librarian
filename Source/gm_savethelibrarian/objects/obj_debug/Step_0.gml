@@ -61,6 +61,7 @@ function _debug_cmd_quick_start(_num)	{ //Quick Start -> Character Select
 	audio_stop_all(); global.pl_character = noone;
 	switch(_num) {
 		case 0: { //Puzzle
+			global.pl_control_ui = true;
 			room_goto(rm_005a_puzzle_thesis);
 			break;
 		}

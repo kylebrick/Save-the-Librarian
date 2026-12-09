@@ -203,6 +203,8 @@ function _state_puzzle()	{
 	//Not holding any pickup object
 	if(global.pickup == noone) {
 		if		(!_touching_pickup()) { //Idle
+			//Init Appear
+			if(alpha < alpha_min) alpha += alpha_spd;
 			_alpha_decr();
 			_scale_decr();
 		}

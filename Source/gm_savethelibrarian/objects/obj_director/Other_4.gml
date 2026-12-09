@@ -129,7 +129,7 @@ switch(room) {
 		}
 		break;
 	}
-	case rm_005a_puzzle_brooke:		{
+	case rm_005a_puzzle_thesis:		{
 
 		//Cursor Init Position
 		with(obj_cursor) {
@@ -141,54 +141,6 @@ switch(room) {
 		with(obj_maestro) {
 			if(audio_group_is_loaded(audiogroup_music)) {
 				if(!audio_is_playing(mus_puzzle)) audio_play_sound(mus_puzzle,0,true);
-			}
-		}
-		break;
-	}
-	case rm_005b_puzzle_catalogue:	{
-
-		//Cursor Init Position
-		with(obj_cursor) {
-			x = mouse_x+obj_camera.x_pos;
-			y = mouse_y+obj_camera.y_pos;
-		}
-
-		//Room Music
-		with(obj_maestro) {
-			if(audio_group_is_loaded(audiogroup_music)) {
-				if(!audio_is_playing(mus_puzzle)) audio_play_sound(mus_puzzle,0,true);
-			}
-		}
-		break;
-	}
-	case rm_005c_puzzle_ruler:		{
-
-		//Cursor Init Position
-		with(obj_cursor) {
-			x = mouse_x+obj_camera.x_pos;
-			y = mouse_y+obj_camera.y_pos;
-		}
-
-		//Room Music
-		with(obj_maestro) {
-			if(audio_group_is_loaded(audiogroup_music)) {
-				if(!audio_is_playing(mus_puzzle)) audio_play_sound(mus_puzzle,0,true);
-			}
-		}
-		break;
-	}
-	case rm_005d_puzzle_miss_info:	{
-
-		//Cursor Init Position
-		with(obj_cursor) {
-			x = mouse_x+obj_camera.x_pos;
-			y = mouse_y+obj_camera.y_pos;
-		}
-
-		//Room Music
-		with(obj_maestro) {
-			if(audio_group_is_loaded(audiogroup_music)) {
-				if(!audio_is_playing(mus_miss_info)) audio_play_sound(mus_miss_info,0,true);
 			}
 		}
 		break;

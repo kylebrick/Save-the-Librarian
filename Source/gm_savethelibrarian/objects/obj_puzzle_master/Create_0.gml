@@ -13,10 +13,17 @@ puzzle_names = [
 ];
 
 //1 - Thesis Statement;
+
 //2 - Sort Keywords;
+
 //3 - Peer Review;
+
 //4 - Paper Structure;
+
 //5 - Parse Quotes;
+
 //6 - Methodology;
+
 //7 - Citing Source;
+
 //8 - Physical Journal;

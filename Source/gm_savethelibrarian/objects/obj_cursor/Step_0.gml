@@ -24,22 +24,11 @@ if(global.pl_control_ui) {
 			_grid_cursor_input();
 			break;
 		}
-		case rm_005a_puzzle_brooke:		{type = 3;
+		case rm_005a_puzzle_thesis:		{type = 1;
 			_move_cursor_to_mouse();
 			break;			
 		}
-		case rm_005b_puzzle_catalogue:	{type = 3;
-			_move_cursor_to_mouse();
-			break;			
-		}
-		case rm_005c_puzzle_ruler:		{type = 3;
-			_move_cursor_to_mouse();
-			break;			
-		}
-		case rm_005d_puzzle_miss_info:	{type = 3;
-			_move_cursor_to_mouse();
-			break;
-		}
+		default: break;
 	}
 }
 else {

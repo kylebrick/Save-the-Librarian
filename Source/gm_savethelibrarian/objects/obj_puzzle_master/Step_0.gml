@@ -1,39 +1,26 @@
 ///@desc Track Outcomes
 
-switch(puzzle) {
-	case 0: break; //Init
-	case 1: { //Thesis Statement
+switch(room) {
+	case rm_005a_puzzle_thesis: { //Thesis Statement
+		
+		if	(instance_exists(obj_thesis_answer_01)) &&
+			(instance_exists(obj_thesis_answer_02)) &&
+			(instance_exists(obj_thesis_answer_03)) &&
+			(instance_exists(obj_thesis_answer_04)) &&
+			(instance_exists(obj_thesis_answer_05)) {
+				if	( obj_thesis_answer_01.selected) &&
+					(!obj_thesis_answer_02.selected) &&
+					(!obj_thesis_answer_03.selected) &&
+					( obj_thesis_answer_04.selected) &&
+					( obj_thesis_answer_05.selected) room_goto_next();
+			}
+		break;
+	}
+	case rm_005b_puzzle_keywords: { //Sort Keywords
 		
 		break;
 	}
-	case 2: { //Sort Keywords
-		
-		break;
-	}
-	case 3: { //Peer Review
-		
-		break;
-	}
-	case 4: { //Paper Structure
-		
-		break;
-	}
-	case 5: { //Parse Quotes
-		
-		break;
-	}
-	case 6: { //Methodology
-		
-		break;
-	}
-	case 7: { //Citing Sources
-		
-		break;
-	}
-	case 8: { //Physical Journal
-		
-		break;
-	}
+	default: break;
 }
 
 //Puzzle Increment
