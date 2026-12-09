@@ -1,13 +1,15 @@
 {
   "$GMObject":"",
-  "%Name":"obj_thesis_answer_2",
-  "eventList":[],
+  "%Name":"obj_puzzle_title",
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
-  "name":"obj_thesis_answer_2",
+  "name":"obj_puzzle_title",
   "overriddenProperties":[],
   "parent":{
-    "name":"1 - Thesis Statement",
-    "path":"folders/Objects/Levels/4 - Puzzles/1 - Thesis Statement.yy",
+    "name":"4 - Puzzles",
+    "path":"folders/Objects/Levels/4 - Puzzles.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -27,7 +29,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_puzzle_title_dith",
+    "path":"sprites/spr_puzzle_title_dith/spr_puzzle_title_dith.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }
