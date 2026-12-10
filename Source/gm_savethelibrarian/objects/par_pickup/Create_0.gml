@@ -9,6 +9,7 @@ scale_min			= 1						;
 scale_max			= scale_min*1.15		;
 scale_spd			= 0.25					;
 image_speed			= 0						;
+depth_orig			= depth					;
 
 pickup_snds			= [
 	sfx_pickup_01,

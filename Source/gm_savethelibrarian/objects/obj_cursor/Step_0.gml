@@ -28,6 +28,10 @@ if(global.pl_control_ui) {
 			_move_cursor_to_mouse();
 			break;			
 		}
+		case rm_005b_puzzle_keywords:	{type = 3;
+			_move_cursor_to_mouse();
+			break;			
+		}
 		default: break;
 	}
 }

@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_thesis_answer_01",
-    "path":"sprites/spr_thesis_answer_01/spr_thesis_answer_01.yy",
+    "name":"spr_thesis_answer",
+    "path":"sprites/spr_thesis_answer/spr_thesis_answer.yy",
   },
   "spriteMaskId":null,
   "visible":true,

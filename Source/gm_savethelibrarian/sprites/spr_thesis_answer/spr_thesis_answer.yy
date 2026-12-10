@@ -1,6 +1,6 @@
 {
   "$GMSprite":"v2",
-  "%Name":"spr_thesis_answer_01",
+  "%Name":"spr_thesis_answer",
   "bboxMode":2,
   "bbox_bottom":33,
   "bbox_left":2,
@@ -23,7 +23,7 @@
     {"$GMImageLayer":"","%Name":"916fc132-48cb-4095-a050-7f81c5cd4b85","blendMode":0,"displayName":"outline","isLocked":false,"name":"916fc132-48cb-4095-a050-7f81c5cd4b85","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
     {"$GMImageLayer":"","%Name":"a7d3f7fd-21e9-4990-bc2c-b4555c7e317c","blendMode":0,"displayName":"base","isLocked":false,"name":"a7d3f7fd-21e9-4990-bc2c-b4555c7e317c","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
-  "name":"spr_thesis_answer_01",
+  "name":"spr_thesis_answer",
   "nineSlice":null,
   "origin":4,
   "parent":{
@@ -35,7 +35,7 @@
   "resourceVersion":"2.0",
   "sequence":{
     "$GMSequence":"v1",
-    "%Name":"spr_thesis_answer_01",
+    "%Name":"spr_thesis_answer",
     "autoRecord":true,
     "backdropHeight":768,
     "backdropImageOpacity":0.5,
@@ -59,7 +59,7 @@
       "resourceType":"KeyframeStore<MomentsEventKeyframe>",
       "resourceVersion":"2.0",
     },
-    "name":"spr_thesis_answer_01",
+    "name":"spr_thesis_answer",
     "playback":1,
     "playbackSpeed":30.0,
     "playbackSpeedType":0,
@@ -71,10 +71,10 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"9297105a-c85f-4880-9fb9-8a7df13cd462","path":"sprites/spr_thesis_answer_01/spr_thesis_answer_01.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"9297105a-c85f-4880-9fb9-8a7df13cd462","path":"sprites/spr_thesis_answer/spr_thesis_answer.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"844b7893-b491-4470-b751-9b0a72ba9fd9","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"a860edb1-5cba-47f7-b7c0-7c5f4f7206f9","path":"sprites/spr_thesis_answer_01/spr_thesis_answer_01.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"a860edb1-5cba-47f7-b7c0-7c5f4f7206f9","path":"sprites/spr_thesis_answer/spr_thesis_answer.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"d31c9924-039e-4598-a2aa-7ecde03965b1","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
